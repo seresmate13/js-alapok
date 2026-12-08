@@ -266,36 +266,55 @@
 
 // console.log(calAge(years[years.length - 1]));
 
+// const Janos = {
+//     firstName : 'János',
+//     lastName : 'Kovács',
+//     age : 2027 - 1991,
+//     job : 'Kábeldugdosó',
+//     friends : ['Csaszi', 'Balázs','Dávid','SAEH'],
+//     hasDriverLicence : true
+// };
+
+// console.log(Janos);
+// console.log(Janos.lastName);
+
+// const nameKey = 'Name';
+// console.log(Janos['last' + nameKey]);
+// console.log(Janos['first' + nameKey]);
+
+// console.log(Janos[`first${nameKey}`]);
+
+// const intrestedIn = prompt('Mit szeretnál tudni Jánosról?');
+
+// if(Janos[intrestedIn]){
+//     console.log(Janos[intrestedIn]);
+// }
+// else{
+//     console.log('Hibás érték.')
+// };
+// // console.log(intrestedIn);
+
+// Janos.location = "Ecsegfalva";
+// Janos['X'] = "@janoskovacs";
+
+
+// console.log(Janos.location)
+// console.log(Janos.X)
+
 const Janos = {
     firstName : 'János',
     lastName : 'Kovács',
-    age : 2027 - 1991,
+    birthyear : 1991,
     job : 'Kábeldugdosó',
-    friends : ['Csaszi', 'Balázs','Dávid','SAEH']
+    friends : ['Csaszi', 'Balázs','Dávid','SAEH'],
+    hasDriverLicence : true,
+    calcAge: function(){
+        // console.log(this)
+        this.age = 2037 - this.birthyear;
+        return this.age;
+    }
 };
 
-console.log(Janos);
-console.log(Janos.lastName);
-
-const nameKey = 'Name';
-console.log(Janos['last' + nameKey]);
-console.log(Janos['first' + nameKey]);
-
-console.log(Janos[`first${nameKey}`]);
-
-const intrestedIn = prompt('Mit szeretnál tudni Jánosról?');
-
-if(Janos[intrestedIn]){
-    console.log(Janos[intrestedIn]);
-}
-else{
-    console.log('Hibás érték.')
-};
-// console.log(intrestedIn);
-
-Janos.location = "Ecsegfalva";
-Janos['X'] = "@janoskovacs";
-
-
-console.log(Janos.location)
-console.log(Janos.X)
+console.log(Janos.age)
+console.log(Janos.calcAge());
+console.log(Janos.age);

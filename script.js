@@ -301,20 +301,36 @@
 // console.log(Janos.location)
 // console.log(Janos.X)
 
-const Janos = {
-    firstName : 'János',
-    lastName : 'Kovács',
-    birthyear : 1991,
-    job : 'Kábeldugdosó',
-    friends : ['Csaszi', 'Balázs','Dávid','SAEH'],
-    hasDriverLicence : true,
-    calcAge: function(){
-        // console.log(this)
-        this.age = 2037 - this.birthyear;
-        return this.age;
-    }
-};
+// const Janos = {
+//     firstName : 'János',
+//     lastName : 'Kovács',
+//     birthyear : 1991,
+//     job : 'Kábeldugdosó',
+//     friends : ['Csaszi', 'Balázs','Dávid','SAEH'],
+//     hasDriverLicence : true,
+//     calcAge: function(){
+//         // console.log(this)
+//         this.age = 2037 - this.birthyear;
+//         return this.age;
+//     }
+// };
 
-console.log(Janos.age)
-console.log(Janos.calcAge());
-console.log(Janos.age);
+// console.log(Janos.age)
+// console.log(Janos.calcAge());
+// console.log(Janos.age);
+
+for(let rep = 4; rep <= 10; rep++){
+    console.log(`Edzés gyakorlat -${rep}. ismétlés`)
+}
+
+const janosArray = [
+    'János',
+    'Kovács',
+    2037 - 1991,
+    'tanár',
+    ['Michael', 'Peter', 'Steven']
+  ];
+
+for (let i = 0; i < janosArray.length; i++){
+    console.log(`${janosArray[i]}`)
+}

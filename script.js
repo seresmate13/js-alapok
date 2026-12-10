@@ -312,16 +312,16 @@
 //         // console.log(this)
 //         this.age = 2037 - this.birthyear;
 //         return this.age;
-//     }
+//     };
 // };
 
-// console.log(Janos.age)
+// console.log(Janos.age);
 // console.log(Janos.calcAge());
 // console.log(Janos.age);
 
-for(let rep = 4; rep <= 10; rep++){
-    console.log(`Edzés gyakorlat -${rep}. ismétlés`)
-}
+// for(let rep = 4; rep <= 10; rep++){
+//     console.log(`Edzés gyakorlat -${rep}. ismétlés`);
+// };
 
 const janosArray = [
     'János',
@@ -331,6 +331,20 @@ const janosArray = [
     ['Michael', 'Peter', 'Steven']
   ];
 
-for (let i = 0; i < janosArray.length; i++){
-    console.log(`${janosArray[i]}`)
+// for (let i = 0; i < janosArray.length; i++){
+//     console.log(`${janosArray[i]}`);
+// };
+
+// const types = [];
+
+// for (let i = 0; i < janosArray.length; i++ ){
+//     console.log(janosArray[i],typeof janosArray[i]);
+//     types[i] = typeof janosArray[i];
+// }
+
+console.log(`--- csak szöveg ---`);
+
+for (let i = 0;i< janosArray.length;i++){
+    if(typeof janosArray[i] !== 'string')continue;
 }
+

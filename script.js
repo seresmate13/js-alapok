@@ -266,7 +266,6 @@
 
 // console.log(calAge(years[years.length - 1]));
 
-<<<<<<< HEAD
 // const friends = [`Talabér`,`Tekla`,`Tóbiás`];
 // console.log(friends);
 
@@ -300,7 +299,6 @@
 //     console.log(`A ${nev} nem szerepel a tömbbe.`);
 // };
 
-=======
 // const Janos = {
 //     firstName : 'János',
 //     lastName : 'Kovács',
@@ -375,33 +373,43 @@ const janosArray = [
 // for (let i = 0; i < janosArray.length; i++ ){
 //     console.log(janosArray[i],typeof janosArray[i]);
 //     types[i] = typeof janosArray[i];
-// }
+// };
 
 // console.log(`--- csak szöveg ---`);
 
 // for (let i = 0;i< janosArray.length;i++){
 //     if(typeof janosArray[i] !== 'string')continue;
     
-//     console.log(janosArray[i], typeof janosArray[i])
-// }
+//     console.log(janosArray[i], typeof janosArray[i]);
+// };
 
 // for (let i = janosArray.lenght - 1; i >= 0 ; i--){
 //   console.log(janosArray[i]);
 //   console.log(i);
-// }
+// };
 
 // console.log(`Balázs lemegy edzeni.`)
 // for (let ser = 1 ; ser <= 4; ser ++){
 //   console.log(`Balázs gyarkolatának ${ser}. sorozata`);
 //   for (let rep = 1; rep <= 6; rep ++){
 //     console.log(`${rep}. imsétlés 🏋️‍♀️`)
-//   }
-// }
+//   };
+// };
 
-let rep = 1;
+// let rep = 1;
 
-while ( rep <= 10){
-  console.log(rep)
-  rep ++;
-}
->>>>>>> f1faaca53b671ace89c18d1bb529ef9c73166a28
+// while ( rep <= 10){
+//   console.log(rep)
+//   rep ++;
+// };
+
+let dice = (Math.trunc(Math.random() * 6 + 1));
+
+while (dice !== 6){
+  console.log(`Ezt dobtad ${dice}`);
+  dice = (Math.trunc(Math.random() * 6 + 1));
+
+  if (dice === 6 ){
+    console.log(`6-ost dobtál ügyes vagy, de vége a játénak:'(`)
+  }
+};

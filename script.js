@@ -266,35 +266,36 @@
 
 // console.log(calAge(years[years.length - 1]))
 
-const friends = [`Talabér`,`Tekla`,`Tóbiás`];
-console.log(friends);
+// const friends = [`Talabér`,`Tekla`,`Tóbiás`];
+// console.log(friends);
 
-const newLenght = friends.push("Martin");
-console.log(friends);
-console.log(newLenght);
+// const newLenght = friends.push("Martin");
+// console.log(friends);
+// console.log(newLenght);
 
-const newLenght2 = friends.unshift("Zsombor");
-console.log(friends);
-console.log(newLenght2);
+// const newLenght2 = friends.unshift("Zsombor");
+// console.log(friends);
+// console.log(newLenght2);
 
-const popped = friends.pop();
-console.log(popped);
-console.log(friends);
+// const popped = friends.pop();
+// console.log(popped);
+// console.log(friends);
 
-const shifted = friends.shift();
-console.log(shifted);
-console.log(friends);
+// const shifted = friends.shift();
+// console.log(shifted);
+// console.log(friends);
 
-console.log(friends.indexOf("Tóbiás"));
-console.log(friends.indexOf("Dávid"));
+// console.log(friends.indexOf("Tóbiás"));
+// console.log(friends.indexOf("Dávid"));
 
-console.log(friends.includes("Tekla"));
+// console.log(friends.includes("Tekla"));
 
-const nev = "Talabér";
+// const nev = "Talabér";
 
-if (friends.includes(nev)){
-    console.log(`A ${nev} szerepel a tömbbe, és az ${friends.indexOf(nev)}. indexen.`);
-}
-else{
-    console.log(`A ${nev} nem szerepel a tömbbe.`);
-};
+// if (friends.includes(nev)){
+//     console.log(`A ${nev} szerepel a tömbbe, és az ${friends.indexOf(nev)}. indexen.`);
+// }
+// else{
+//     console.log(`A ${nev} nem szerepel a tömbbe.`);
+// };
+

@@ -326,8 +326,8 @@
 const janosArray = [
     'János',
     'Kovács',
-    2037 - 1991,
-    'tanár',
+    2026 - 1991,
+    'Kábeldugdosó',
     ['Michael', 'Peter', 'Steven']
   ];
 
@@ -342,9 +342,30 @@ const janosArray = [
 //     types[i] = typeof janosArray[i];
 // }
 
-console.log(`--- csak szöveg ---`);
+// console.log(`--- csak szöveg ---`);
 
-for (let i = 0;i< janosArray.length;i++){
-    if(typeof janosArray[i] !== 'string')continue;
+// for (let i = 0;i< janosArray.length;i++){
+//     if(typeof janosArray[i] !== 'string')continue;
+    
+//     console.log(janosArray[i], typeof janosArray[i])
+// }
+
+// for (let i = janosArray.lenght - 1; i >= 0 ; i--){
+//   console.log(janosArray[i]);
+//   console.log(i);
+// }
+
+// console.log(`Balázs lemegy edzeni.`)
+// for (let ser = 1 ; ser <= 4; ser ++){
+//   console.log(`Balázs gyarkolatának ${ser}. sorozata`);
+//   for (let rep = 1; rep <= 6; rep ++){
+//     console.log(`${rep}. imsétlés 🏋️‍♀️`)
+//   }
+// }
+
+let rep = 1;
+
+while ( rep <= 10){
+  console.log(rep)
+  rep ++;
 }
-

@@ -2,7 +2,7 @@
 
 // console.log("Sikeres összekötés ✅");
 
-// Alapvető perátorok
+// Alapvető perátorok;
 
 // const now = 2026;
 // const eletkorDavid = now - 2009;
@@ -17,7 +17,7 @@
 // const keresztNev = "Talabér";
 // console.log(vezetekNev + " " +keresztNev);
 
-// //Érték adás lehetőségei
+// //Érték adás lehetőségei;
 
 // let x = 10 + 5;
 
@@ -31,7 +31,7 @@
 
 // console.log(x);
 
-//Összehasonlító operátorok
+//Összehasonlító operátorok;
 
 // console.log(eletkorDavid >= eletkorTalaber);
 
@@ -66,14 +66,14 @@
 
 // if(szuletesiEv <= 2000){
 //     szazad = 20;
-//     console.log(`${szazad} században születtél.`)
+//     console.log(`${szazad} században születtél.`);
 // }
 // else{
 //     szazad = 21;
-//     console.log(`${szazad} században születtél.`)
-// }
+//     console.log(`${szazad} században születtél.`);
+// };
 
-// console.log(szazad)
+// console.log(szazad);
 
 // const kor = 18;
 
@@ -94,15 +94,15 @@
 //     console.log("A 7 id egy jó szám.");
 // }
 // else if (kedvenc === 27){
-//     console.log("A 27 a legjobb szám.")
+//     console.log("A 27 a legjobb szám.");
 // }
 // else{
-//     console.log("Más számot válazstottál.")
-// }
+//     console.log("Más számot válazstottál.");
+// };
 
 // if (kedvenc !== 27){
-//     console.log("Nem értem miért nem 27-et választottál")
-// }
+//     console.log("Nem értem miért nem 27-et választottál");
+// };
 
 // const age = 16;
 // const a = age >= 20;
@@ -111,7 +111,7 @@
 // console.log(a);
 // console.log(b);
 
-// Logikai operátorok
+// Logikai operátorok;
 
 // console.log(!a);
 // console.log(a && b);
@@ -135,19 +135,19 @@
 
 // if (passTest){
 //     hasDriversLicence = true;
-// }
+// };
 
 // if (hasDriversLicence){
-//     console.log(`Vezethetek.`)
-// }
+//     console.log(`Vezethetek.`);
+// };
 
 // const interface = `hangkártya`;
 // const if = `hangkártya`;
 // const private = 23;
 
 // function logger(){
-//     console.log(`A nevem talabér`)
-// }
+//     console.log(`A nevem talabér`);
+// };
 
 // logger();
 // logger();
@@ -159,7 +159,7 @@
 //     // console.log(apples,oranges);
 //     const juice = `Gyümölcslé ${apples} db almából ${oranges} db narancsból`;
 //     return juice;
-// }
+// };
 
 // const applejuice = fruitProcessor(5,0);
 // console.log(applejuice);
@@ -173,14 +173,14 @@
 // //FÜGGVÉNYDEKRALÁCIÓ
 // function calage1(birthday){
 //     return 2026 - birthday;
-// }
+// };
 
 // const age1 = calage1(2009);
 // console.log(age1);
 
 // //FÜGGVÉNYKIFEJEZÉS
 // const calcAge2 = function(birthdayYear){
-//     return 2026 - birthdayYear
+//     return 2026 - birthdayYear;
 // };
 
 // const age2 = calcAge2(2009);
@@ -264,8 +264,9 @@
 
 // console.log(calAge(years));
 
-// console.log(calAge(years[years.length - 1]))
+// console.log(calAge(years[years.length - 1]));
 
+<<<<<<< HEAD
 // const friends = [`Talabér`,`Tekla`,`Tóbiás`];
 // console.log(friends);
 
@@ -299,3 +300,108 @@
 //     console.log(`A ${nev} nem szerepel a tömbbe.`);
 // };
 
+=======
+// const Janos = {
+//     firstName : 'János',
+//     lastName : 'Kovács',
+//     age : 2027 - 1991,
+//     job : 'Kábeldugdosó',
+//     friends : ['Csaszi', 'Balázs','Dávid','SAEH'],
+//     hasDriverLicence : true
+// };
+
+// console.log(Janos);
+// console.log(Janos.lastName);
+
+// const nameKey = 'Name';
+// console.log(Janos['last' + nameKey]);
+// console.log(Janos['first' + nameKey]);
+
+// console.log(Janos[`first${nameKey}`]);
+
+// const intrestedIn = prompt('Mit szeretnál tudni Jánosról?');
+
+// if(Janos[intrestedIn]){
+//     console.log(Janos[intrestedIn]);
+// }
+// else{
+//     console.log('Hibás érték.')
+// };
+// // console.log(intrestedIn);
+
+// Janos.location = "Ecsegfalva";
+// Janos['X'] = "@janoskovacs";
+
+
+// console.log(Janos.location)
+// console.log(Janos.X)
+
+// const Janos = {
+//     firstName : 'János',
+//     lastName : 'Kovács',
+//     birthyear : 1991,
+//     job : 'Kábeldugdosó',
+//     friends : ['Csaszi', 'Balázs','Dávid','SAEH'],
+//     hasDriverLicence : true,
+//     calcAge: function(){
+//         // console.log(this)
+//         this.age = 2037 - this.birthyear;
+//         return this.age;
+//     };
+// };
+
+// console.log(Janos.age);
+// console.log(Janos.calcAge());
+// console.log(Janos.age);
+
+// for(let rep = 4; rep <= 10; rep++){
+//     console.log(`Edzés gyakorlat -${rep}. ismétlés`);
+// };
+
+const janosArray = [
+    'János',
+    'Kovács',
+    2026 - 1991,
+    'Kábeldugdosó',
+    ['Michael', 'Peter', 'Steven']
+  ];
+
+// for (let i = 0; i < janosArray.length; i++){
+//     console.log(`${janosArray[i]}`);
+// };
+
+// const types = [];
+
+// for (let i = 0; i < janosArray.length; i++ ){
+//     console.log(janosArray[i],typeof janosArray[i]);
+//     types[i] = typeof janosArray[i];
+// }
+
+// console.log(`--- csak szöveg ---`);
+
+// for (let i = 0;i< janosArray.length;i++){
+//     if(typeof janosArray[i] !== 'string')continue;
+    
+//     console.log(janosArray[i], typeof janosArray[i])
+// }
+
+// for (let i = janosArray.lenght - 1; i >= 0 ; i--){
+//   console.log(janosArray[i]);
+//   console.log(i);
+// }
+
+// console.log(`Balázs lemegy edzeni.`)
+// for (let ser = 1 ; ser <= 4; ser ++){
+//   console.log(`Balázs gyarkolatának ${ser}. sorozata`);
+//   for (let rep = 1; rep <= 6; rep ++){
+//     console.log(`${rep}. imsétlés 🏋️‍♀️`)
+//   }
+// }
+
+let rep = 1;
+
+while ( rep <= 10){
+  console.log(rep)
+  rep ++;
+}
+>>>>>>> f1faaca53b671ace89c18d1bb529ef9c73166a28

@@ -403,13 +403,35 @@ const janosArray = [
 //   rep ++;
 // };
 
-let dice = (Math.trunc(Math.random() * 6 + 1));
+// let dice = (Math.trunc(Math.random() * 6 + 1));
 
-while (dice !== 6){
-  console.log(`Ezt dobtad ${dice}`);
-  dice = (Math.trunc(Math.random() * 6 + 1));
+// while (dice !== 6){
+//   console.log(`Ezt dobtad ${dice}`);
+//   dice = (Math.trunc(Math.random() * 6 + 1));
 
-  if (dice === 6 ){
-    console.log(`6-ost dobtál ügyes vagy, de vége a játénak:'(`)
-  }
-};
+//   if (dice === 6 ){
+//     console.log(`6-ost dobtál ügyes vagy, de vége a játénak:'(`)
+//   }
+// };
+
+// const manoPluszRenszarvas = 180;
+// const mikuRenszarvas = 260;
+// const mikuMano = 140;
+
+// const haromEgyutt = (manoPluszRenszarvas + mikuMano + mikuRenszarvas) / 2;
+
+// const miku = haromEgyutt - manoPluszRenszarvas;
+// const renszarvas = haromEgyutt - mikuMano;
+// const mano = haromEgyutt - mikuRenszarvas;
+// console.log(`Hárman együtt ${haromEgyutt}kg`)
+// console.log(`Mikulás: ${miku}kg`)
+// console.log(`Rénszarvas: ${renszarvas}kg`)
+// console.log(`Manó: ${mano}kg`)
+
+let osszesSzarvas = 1;
+
+while(osszesSzarvas + 24 !== osszesSzarvas * 4){
+  osszesSzarvas += 1
+}
+
+console.log(`${osszesSzarvas - 1} fekete orrú szarvas húzta a mikulás szánját.`)
